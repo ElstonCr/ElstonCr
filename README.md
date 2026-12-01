@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Elston 👋
 
-<!--
-**ElstonCr/ElstonCr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer with 3+ years building and maintaining production SaaS applications with Ruby on Rails and PostgreSQL. I enjoy backend work: debugging production issues, improving performance, and keeping codebases maintainable.
 
-Here are some ideas to get you started:
+## Tech Stack
+- **Languages:** Ruby, JavaScript, SQL
+- **Backend:** Ruby on Rails
+- **Databases:** PostgreSQL
+- **Frontend:** HTML, CSS, HAML
+- **Tools:** Git, GitHub, GitLab, Linux, AWS EC2
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Building
+- [Conecta](https://github.com/ElstonCr/conecta): Rails 8.1 API
+- [Conecta Web](https://github.com/ElstonCr/conecta-web): React frontend for Conecta
+
+## Currently Learning
+- React and API design
+- System design and cloud infrastructure
